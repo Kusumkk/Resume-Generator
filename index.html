@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ResumeCraft Pro - AI Resume Builder</title>
+  <meta name="description" content="Create professional resumes in minutes with our AI-powered resume builder. Trusted by thousands of job seekers worldwide.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index2.html">
+        <i class="fas fa-file-alt text-primary mr-2"></i>
+        <span class="font-weight-bold">ResumeCraft <span class="text-warning">Pro</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index2.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#help">Help</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="container mt-4">
+    <div class="row">
+      <div class="col-lg-8 mx-auto">
+        <!-- Header -->
+        <div class="text-center mb-5">
+          <h1 class="display-4 font-weight-bold text-primary mb-3">
+            <i class="fas fa-magic mr-2"></i>
+            AI Resume Builder
+          </h1>
+          <p class="lead text-muted">
+            Create a professional resume in minutes with our intelligent AI-powered builder
+          </p>
+          <div class="progress-indicator mt-4">
+            <div class="step active">
+              <i class="fas fa-edit"></i>
+              <span>Fill Details</span>
+            </div>
+            <div class="step">
+              <i class="fas fa-eye"></i>
+              <span>Preview</span>
+            </div>
+            <div class="step">
+              <i class="fas fa-download"></i>
+              <span>Download</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="card shadow-lg border-0">
+          <div class="card-header bg-primary text-white">
+            <h5 class="mb-0">
+              <i class="fas fa-user mr-2"></i>
+              Personal Information
+            </h5>
+          </div>
+          <div class="card-body p-4">
+            <form id="resume-form">
+              <!-- Personal Information Section -->
+              <div class="form-section mb-4">
+                <h6 class="section-title text-primary mb-3">
+                  <i class="fas fa-user mr-2"></i>
+                  Personal Information
+                </h6>
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <label for="name" class="font-weight-bold">Full Name *</label>
+                      <input type="text" class="form-control" id="name" placeholder="Enter your full name" required />
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <label for="phone" class="font-weight-bold">Phone Number *</label>
+                      <input type="tel" class="form-control" id="phone" placeholder="+1 (555) 123-4567" required />
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <label for="email" class="font-weight-bold">Email Address *</label>
+                      <input type="email" class="form-control" id="email" placeholder="your.email@example.com" required />
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <label for="linkedin" class="font-weight-bold">LinkedIn Profile</label>
+                      <input type="url" class="form-control" id="linkedin" placeholder="https://linkedin.com/in/yourprofile" />
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="github" class="font-weight-bold">GitHub Profile</label>
+                  <input type="url" class="form-control" id="github" placeholder="https://github.com/yourusername" />
+                </div>
+              </div>
+
+              <!-- Professional Summary Section -->
+              <div class="form-section mb-4">
+                <h6 class="section-title text-primary mb-3">
+                  <i class="fas fa-file-alt mr-2"></i>
+                  Professional Summary
+                </h6>
+                <div class="form-group">
+                  <label for="profile" class="font-weight-bold">Profile Summary *</label>
+                  <textarea class="form-control" id="profile" rows="4" placeholder="Write a compelling summary of your professional background, skills, and career objectives..." required></textarea>
+                  <small class="form-text text-muted">Keep it concise but impactful (2-3 sentences)</small>
+                </div>
+              </div>
+
+              <!-- Work Experience Section -->
+              <div class="form-section mb-4">
+                <h6 class="section-title text-primary mb-3">
+                  <i class="fas fa-briefcase mr-2"></i>
+                  Work Experience
+                </h6>
+                <div class="form-group">
+                  <label for="work-experience" class="font-weight-bold">Work Experience *</label>
+                  <textarea class="form-control" id="work-experience" rows="6" placeholder="Include your job title, company name, employment dates, and key achievements..." required></textarea>
+                  <small class="form-text text-muted">Format: Job Title at Company Name (Month Year - Month Year) - Key achievements and responsibilities</small>
+                </div>
+              </div>
+
+              <!-- Education Section -->
+              <div class="form-section mb-4">
+                <h6 class="section-title text-primary mb-3">
+                  <i class="fas fa-graduation-cap mr-2"></i>
+                  Education
+                </h6>
+                <div class="form-group">
+                  <label for="education" class="font-weight-bold">Education *</label>
+                  <textarea class="form-control" id="education" rows="4" placeholder="Include your degree, institution, graduation year, and any relevant academic achievements..." required></textarea>
+                  <small class="form-text text-muted">Format: Degree in Field from University Name (Year) - GPA, honors, relevant coursework</small>
+                </div>
+              </div>
+
+              <!-- Skills Section -->
+              <div class="form-section mb-4">
+                <h6 class="section-title text-primary mb-3">
+                  <i class="fas fa-tools mr-2"></i>
+                  Skills & Competencies
+                </h6>
+                <div class="form-group">
+                  <label for="skills" class="font-weight-bold">Skills *</label>
+                  <input type="text" class="form-control" id="skills" placeholder="JavaScript, Python, React, Project Management, Leadership..." required />
+                  <small class="form-text text-muted">Separate skills with commas. Include both technical and soft skills.</small>
+                </div>
+              </div>
+
+              <!-- Projects Section -->
+              <div class="form-section mb-4">
+                <h6 class="section-title text-primary mb-3">
+                  <i class="fas fa-project-diagram mr-2"></i>
+                  Projects & Achievements
+                </h6>
+                <div class="form-group">
+                  <label for="projects" class="font-weight-bold">Projects *</label>
+                  <textarea class="form-control" id="projects" rows="5" placeholder="Describe your key projects, including technologies used, your role, and outcomes achieved..." required></textarea>
+                  <small class="form-text text-muted">Include project names, technologies, your role, and quantifiable results</small>
+                </div>
+              </div>
+
+              <!-- Certifications Section -->
+              <div class="form-section mb-4">
+                <h6 class="section-title text-primary mb-3">
+                  <i class="fas fa-certificate mr-2"></i>
+                  Certifications & Awards
+                </h6>
+                <div class="form-group">
+                  <label for="certificates" class="font-weight-bold">Certificates & Awards</label>
+                  <textarea class="form-control" id="certificates" rows="3" placeholder="List any relevant certifications, awards, or recognitions..."></textarea>
+                  <small class="form-text text-muted">Optional: Include certification names, issuing organizations, and dates</small>
+                </div>
+              </div>
+
+              <!-- Submit Button -->
+              <div class="text-center mt-4">
+                <button type="submit" class="btn btn-primary btn-lg px-5">
+                  <i class="fas fa-magic mr-2"></i>
+                  Generate Professional Resume
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Resume Preview Section -->
+    <div class="row mt-5">
+      <div class="col-12">
+        <div class="card shadow-lg border-0" id="resume-preview-card" style="display: none;">
+          <div class="card-header bg-success text-white d-flex justify-content-between align-items-center">
+            <h5 class="mb-0">
+              <i class="fas fa-eye mr-2"></i>
+              Resume Preview
+            </h5>
+            <div class="btn-group">
+              <button id="download-btn" class="btn btn-light btn-sm">
+                <i class="fas fa-download mr-1"></i>
+                Download PDF
+              </button>
+              <button id="print-btn" class="btn btn-light btn-sm">
+                <i class="fas fa-print mr-1"></i>
+                Print
+              </button>
+            </div>
+          </div>
+          <div class="card-body p-0">
+            <div id="resume" class="resume bg-white p-4"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
